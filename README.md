@@ -6,6 +6,9 @@ Curated PRs and issues, grouped by repo, with impact and portability notes.
 
 - [2026-10-30 → 2026-11-06](digests/2026-11-06_digest.md)
 - [2026-11-06 → 2026-11-13](digests/2026-11-13_digest.md)
+- [2026-11-13 → 2026-11-20](digests/2026-11-20_digest.md)
+- [2026-11-20 → 2026-11-27](digests/2026-11-27_digest.md)
+- [2026-11-27 → 2026-12-04](digests/2026-12-04_digest.md)
 
 ## Full indexes
 
@@ -13,6 +16,9 @@ Every cached item for the period, unfiltered and unranked — the appendix behin
 
 - [2026-10-30 → 2026-11-06](digests/2026-11-06_full_index.md)
 - [2026-11-06 → 2026-11-13](digests/2026-11-13_full_index.md)
+- [2026-11-13 → 2026-11-20](digests/2026-11-20_full_index.md)
+- [2026-11-20 → 2026-11-27](digests/2026-11-27_full_index.md)
+- [2026-11-27 → 2026-12-04](digests/2026-12-04_full_index.md)
 
 ## How are digests built?
 
